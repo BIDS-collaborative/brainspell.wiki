@@ -17,6 +17,8 @@ Add to /etc/hosts:
 
 ### Set up apache config
 
+This assumes you have checked out brainspell to your home directory (`/home/oski/brainspell`).
+
 From `/etc/apache2/mods-enabled`:
 
 ```
@@ -26,7 +28,7 @@ $ sudo ln -s ../mods-available/headers.load .
 From `/etc/apache2/sites-enabled`:
 
 ```
-$ sudo ln -s <brainspell_git_dir>/conf/apache-brainspell.conf .
+$ sudo ln -s <brainspell_git_dir>/conf/apache-site-brainspell.conf .
 ```
 
 From `/etc/apache2/conf-enabled`:
