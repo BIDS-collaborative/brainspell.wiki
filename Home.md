@@ -1,1 +1,1 @@
-Instructions have been removed to installation-from-JB.txt.
+Setup is discussed in README.md and some notes about the application are in Documentation.md. Let's keep stuff in the repo for now.
